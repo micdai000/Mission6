@@ -1,0 +1,42 @@
+@model Movies
+
+<h1>Enter a Movie to the Collection</h1>
+
+@* Forms tag that contains Category, Title, year, Director, Rating, Edited, Lent To, & Notes*@
+<form method="post">
+    <label asp-for="Category">Category:</label>
+    <input asp-for="Category"/>
+    <br/>
+    <label asp-for="Title">Title:</label>
+    <input asp-for="Title"/>
+    <br/>
+    <label asp-for="Year">Year:</label>
+    <input asp-for="Year"/>
+    <br/>
+    <label asp-for="Director">Director:</label>
+    <input asp-for="Director"/>
+    <br/>
+    <label asp-for="Rating">Rating:</label>
+    <select asp-for="Rating">
+        <option>G</option>
+        <option>PG</option>
+        <option>PG-13</option>
+        <option>R</option>
+    </select>
+    <br/>
+    <label asp-for="Edited">Edited?</label>
+    <select asp-for="Edited">
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+    </select>
+    <br/>
+    <label asp-for="lentTo">Lent To:</label>
+    <input asp-for="lentTo"/>
+    <br/>
+    <label asp-for="Notes">Notes:</label>
+    <input asp-for="Notes" maxlength="25"/>
+    <br/>
+    <button type="submit">Submit Movie</button>
+    
+</form>
+
