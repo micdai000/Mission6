@@ -4,17 +4,28 @@
 
 @* Forms tag that contains Category, Title, year, Director, Rating, Edited, Lent To, & Notes*@
 <form method="post">
-    <label asp-for="Category">Category:</label>
-    <input asp-for="Category"/>
+    <input type="hidden" asp-for="MovieID"/>
+    
+    <select asp-for="CategoryId">
+        <option value="0">Select a Category</option>
+        @foreach (Category c in ViewBag.Categories)
+        {
+            <option value="@c.CategoryId">@c.CategoryName</option>
+        }
+    </select>
+    <span asp-validation-for="CategoryId" style="color:red;"></span>
     <br/>
     <label asp-for="Title">Title:</label>
     <input asp-for="Title"/>
+    <span asp-validation-for="Title" style="color:red;"></span>
     <br/>
     <label asp-for="Year">Year:</label>
     <input asp-for="Year"/>
+    <span asp-validation-for="Year" style="color:red;"></span>
     <br/>
     <label asp-for="Director">Director:</label>
     <input asp-for="Director"/>
+    <span asp-validation-for="Director" style="color:red;"></span>
     <br/>
     <label asp-for="Rating">Rating:</label>
     <select asp-for="Rating">
@@ -29,9 +40,17 @@
         <option value="true">Yes</option>
         <option value="false">No</option>
     </select>
+    <span asp-validation-for="Edited" style="color:red;"></span>
     <br/>
     <label asp-for="lentTo">Lent To:</label>
     <input asp-for="lentTo"/>
+    <br/>
+    <label asp-for="CopiedToPlex">Copied To Plex</label>
+    <select asp-for="CopiedToPlex">
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+    </select>
+    <span asp-validation-for="CopiedToPlex" style="color:red;"></span>
     <br/>
     <label asp-for="Notes">Notes:</label>
     <input asp-for="Notes" maxlength="25"/>
@@ -39,4 +58,8 @@
     <button type="submit">Submit Movie</button>
     
 </form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
 

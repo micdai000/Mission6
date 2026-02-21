@@ -269,3 +269,4 @@
 /Users/michaeldai/RiderProjects/Mission6/Mission6/obj/Debug/net10.0/Mission6.pdb
 /Users/michaeldai/RiderProjects/Mission6/Mission6/obj/Debug/net10.0/Mission6.genruntimeconfig.cache
 /Users/michaeldai/RiderProjects/Mission6/Mission6/obj/Debug/net10.0/ref/Mission6.dll
+/Users/michaeldai/RiderProjects/Mission6/Mission6/obj/Debug/net10.0/Mission6.sourcelink.json
